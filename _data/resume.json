@@ -1,37 +1,249 @@
 {
-  "basics": {"name": "Alex Rivera", "label": "PhD Candidate in Economics", "affiliation": "Example University", "email": "alex.rivera@example.edu", "location": "Department of Economics, Example City", "image": "assets/photo.svg",
-    "summary": "I am an applied microeconomist studying how labor markets respond to public policy, using administrative data. I am on the 2026-27 job market.",
-    "cvUrl": "files/cv.pdf",
-    "profiles": [{"network": "Google Scholar", "url": "https://scholar.google.com"}, {"network": "SSRN", "url": "https://ssrn.com"}, {"network": "ORCID", "url": "https://orcid.org"}]},
+  "basics": {
+    "name": "Yingfei Mu",
+    "label": "",
+    "affiliation": "Johns Hopkins University",
+    "email": "ymu7@jh.edu",
+    "location": "",
+    "summary": "I am a PhD student in Economics at Johns Hopkins University, where I also completed an M.A. in Economics. My research focuses on microeconomic theory, information economics and environmental economics. My job market paper, \"Competition and Punishment in Expert Markets,\" studies how punishment affects expert misconduct when detecting fraud requires conflicting recommendations from competing providers.",
+    "cvUrl": "",
+    "profiles": [
+      {
+        "network": "Website",
+        "url": "https://infinitemu.github.io/"
+      }
+    ]
+  },
   "research": {
-    "interests": ["Labor economics", "Public economics", "Applied econometrics"],
-    "featured": {"label": "Job market paper", "title": "Minimum Wages, Monitoring and the Quality of Matches", "coauthors": [],
-      "abstract": "I study how a large minimum wage increase changes who gets hired and how long matches last. Using linked employer-employee records, I find that firms hire fewer but more productive workers, and that separations fall among incumbents. A search model with monitoring costs rationalizes these patterns and implies modest welfare gains for low-wage workers.",
-      "links": [{"label": "PDF", "url": "files/jmp.pdf"}, {"label": "Slides", "url": "files/slides.pdf"}, {"label": "Online appendix", "url": "files/appendix.pdf"}]},
+    "interests": [
+      "Microeconomic Theory",
+      "Information Economics",
+      "Environmental Economics"
+    ],
+    "featured": {
+      "label": "Job Market Paper",
+      "title": "Competition and Punishment in Expert Markets",
+      "coauthors": [],
+      "abstract": "This paper studies how punishment affects expert misconduct when detecting fraud requires conflicting recommendations from competing providers. Stronger penalties can sustain honest advice without eliminating fraudulent equilibria and can increase fraud and prices. Expected punishment remains bounded even as nominal penalties grow arbitrarily large.",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "https://www.dropbox.com/scl/fi/syjdmc11tqs9vkmqjc36p/punishment.pdf?rlkey=96ybr1n3bgd9m4yh0dgkh5x24&dl=0"
+        }
+      ]
+    },
     "papers": [
-      {"title": "Training Subsidies and Job Mobility", "status": "Working paper", "venue": "", "year": "2026", "coauthors": ["Jordan Lee", "Sam Okafor"], "abstract": "We evaluate a workforce training subsidy using a staggered rollout across regions. Participants move to higher-paying firms within two years.", "links": [{"label": "PDF", "url": "files/training.pdf"}]},
-      {"title": "Commuting Costs and Labor Supply", "status": "Published", "venue": "Journal of Labor Economics", "year": "2025", "coauthors": ["Jordan Lee"], "abstract": "", "links": [{"label": "Journal", "url": "https://example.org/jole"}]},
-      {"title": "Firm Wage Premia After Automation", "status": "Work in progress", "venue": "", "year": "", "coauthors": [], "abstract": "", "links": []}
-    ]},
+      {
+        "title": "Information Differentiation under Correlation Neglect",
+        "status": "Submitted",
+        "venue": "",
+        "year": "",
+        "coauthors": [
+          "Xinyang Wang"
+        ],
+        "abstract": "Correlation neglect can induce providers to differentiate. Consumers who neglect correlation when updating but correctly assess learning efficiency prefer both sources only below a correlation cutoff. To retain these consumers, the less accurate provider must sufficiently differentiate its information, creating an equilibrium cap on correlation that improves learning whenever it lowers correlation.",
+        "links": [
+          {
+            "label": "SSRN",
+            "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7423579"
+          }
+        ]
+      },
+      {
+        "title": "What's Missing in Environmental Self-Monitoring: Evidence from Strategic Shutdowns of Pollution Monitors",
+        "status": "Published",
+        "venue": "The Review of Economics and Statistics, 108(3): 597–612",
+        "year": "2026",
+        "coauthors": [
+          "Edward Rubin",
+          "Eric Yongchen Zou"
+        ],
+        "abstract": "",
+        "links": [
+          {
+            "label": "DOI",
+            "url": "https://doi.org/10.1162/rest_a_01477"
+          }
+        ]
+      }
+    ]
+  },
   "education": [
-    {"institution": "Example University", "studyType": "PhD", "area": "Economics", "endDate": "Expected 2027"},
-    {"institution": "University of Somewhere", "studyType": "MSc", "area": "Economics", "endDate": "2021"},
-    {"institution": "College of Elsewhere", "studyType": "BA", "area": "Economics and Mathematics", "endDate": "2019"}],
+    {
+      "institution": "Johns Hopkins University",
+      "studyType": "Ph.D.",
+      "area": "Economics",
+      "endDate": "2027"
+    },
+    {
+      "institution": "Johns Hopkins University",
+      "studyType": "M.A.",
+      "area": "Economics",
+      "endDate": "2025"
+    },
+    {
+      "institution": "University of Oregon",
+      "studyType": "M.S.",
+      "area": "Economics",
+      "endDate": "2021"
+    },
+    {
+      "institution": "North Dakota State University",
+      "studyType": "Ph.D.",
+      "area": "Statistics",
+      "endDate": "2015"
+    },
+    {
+      "institution": "Beijing Normal University",
+      "studyType": "M.S.",
+      "area": "Probability and Mathematical Statistics",
+      "endDate": "2011"
+    },
+    {
+      "institution": "Beijing Normal University",
+      "studyType": "B.S.",
+      "area": "Statistics",
+      "endDate": "2008"
+    }
+  ],
   "teaching": [
-    {"course": "Econometrics", "role": "Teaching assistant", "institution": "Example University", "term": "Fall 2025"},
-    {"course": "Labor Economics", "role": "Instructor", "institution": "Example University", "term": "Summer 2025"},
-    {"course": "Principles of Microeconomics", "role": "Teaching assistant", "institution": "Example University", "term": "2023-2024"}],
+    {
+      "course": "Graduate Micro Theory II",
+      "role": "Teaching Assistant",
+      "institution": "Johns Hopkins University",
+      "term": "Spring 2026"
+    },
+    {
+      "course": "Microeconomic Theory",
+      "role": "Teaching Assistant",
+      "institution": "Johns Hopkins University",
+      "term": "Spring 2025"
+    },
+    {
+      "course": "Mathematical Thinking and Reasoning in Economics",
+      "role": "Teaching Assistant",
+      "institution": "Johns Hopkins University",
+      "term": "Fall 2024 and Fall 2025"
+    },
+    {
+      "course": "Elements of Microeconomics",
+      "role": "Teaching Assistant",
+      "institution": "Johns Hopkins University",
+      "term": "Spring 2024"
+    },
+    {
+      "course": "Undergraduate Game Theory",
+      "role": "Teaching Assistant",
+      "institution": "Johns Hopkins University",
+      "term": "Fall 2023"
+    }
+  ],
   "awards": [
-    {"title": "Dissertation Fellowship", "awarder": "Example University", "date": "2026"},
-    {"title": "Best Third-Year Paper", "awarder": "Department of Economics", "date": "2025"},
-    {"title": "Graduate Teaching Award", "awarder": "Example University", "date": "2024"}],
+    {
+      "title": "T. Rowe Price Fellowship",
+      "awarder": "Johns Hopkins University",
+      "date": "2021–2023"
+    },
+    {
+      "title": "Graduate Fellowship",
+      "awarder": "Johns Hopkins University",
+      "date": "2021–2027"
+    },
+    {
+      "title": "Graduate Fellowship",
+      "awarder": "Beijing Normal University",
+      "date": "2008–2011"
+    },
+    {
+      "title": "University Scholarship: First Class",
+      "awarder": "Beijing Normal University",
+      "date": "2005 and 2006"
+    },
+    {
+      "title": "University Scholarship: Second Class",
+      "awarder": "Beijing Normal University",
+      "date": "2007"
+    }
+  ],
   "talks": [
-    {"event": "Annual Meeting of the Labor Economists Association", "date": "2026"},
-    {"event": "Midwest Economics Conference", "date": "2025"},
-    {"event": "Applied Microeconomics Seminar, Example University", "date": "2025"}],
+    {
+      "event": "Theory Seminar, Johns Hopkins University",
+      "date": "2024, 2025, and 2026"
+    }
+  ],
   "references": [
-    {"name": "Prof. Dana Whitfield", "title": "Professor of Economics", "institution": "Example University", "email": "dana.whitfield@example.edu"},
-    {"name": "Prof. Chris Moreno", "title": "Associate Professor", "institution": "Example University", "email": "chris.moreno@example.edu"},
-    {"name": "Prof. Priya Nair", "title": "Professor of Economics", "institution": "University of Somewhere", "email": "priya.nair@example.edu"}],
-  "meta": {"cvtogit": {"theme": "classic", "sectionOrder": ["research", "education", "teaching", "awards", "talks", "references"], "hiddenSections": [], "showEmail": true, "showBadge": true}}
+    {
+      "name": "Edi Karni, Ph.D.",
+      "title": "Scott and Barbara Black Professor of Economics",
+      "institution": "Department of Economics, Johns Hopkins University",
+      "email": "karni@jhu.edu"
+    },
+    {
+      "name": "Brendan Daley, Ph.D.",
+      "title": "Ralph S. O'Connor Professor of Economics",
+      "institution": "Department of Economics, Johns Hopkins University",
+      "email": "brendan.daley@jhu.edu"
+    },
+    {
+      "name": "Ying Chen, Ph.D.",
+      "title": "Professor and Vice Dean for Graduate Education",
+      "institution": "Department of Economics, Johns Hopkins University",
+      "email": "ying.chen@jhu.edu"
+    }
+  ],
+  "extra": [
+    {
+      "id": "x1",
+      "title": "Professional Service",
+      "items": [
+        {
+          "title": "Organizer, Theory Brownbag",
+          "detail": "Johns Hopkins University",
+          "date": "2024–2025"
+        },
+        {
+          "title": "Referee Service",
+          "detail": "The Quarterly Review of Economics and Finance; Journal of Policy Analysis and Management",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "id": "x2",
+      "title": "Skills",
+      "items": [
+        {
+          "title": "Computing",
+          "detail": "Python, R",
+          "date": ""
+        },
+        {
+          "title": "Languages",
+          "detail": "Mandarin (native), English (fluent), Japanese (beginner)",
+          "date": ""
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "cvtogit": {
+      "sectionOrder": [
+        "research",
+        "education",
+        "teaching",
+        "awards",
+        "talks",
+        "x1",
+        "x2",
+        "references"
+      ],
+      "hiddenSections": [
+        "references"
+      ],
+      "showEmail": true,
+      "showBadge": true,
+      "theme": "classic",
+      "lang": "en"
+    }
+  }
 }
